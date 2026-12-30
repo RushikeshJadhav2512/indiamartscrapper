@@ -166,5 +166,4 @@ Star the repo ⭐ and become my star hero!
 It's just 1 click, but it means the world to me.
 
 [![Star us on GitHub](https://raw.githubusercontent.com/rushikeshcloud/google-maps-scraper/master/screenshots/star-us.png)](https://github.com/RushikeshJadhav2512/indiamartscrapper)
-#   i n d i a m a r t s c r a p p e r  
- 
+# indiamartscrapper
