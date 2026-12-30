@@ -142,24 +142,6 @@ response = requests.get(
 print(response.json())
 ```
 
-## 💬 Have Questions? We Have Answers.
-
-You're a developer — we know how hard completing a project can be. So we offer full support: just message us and we'll reply ✅ with a solution within 1 working day.
-
-[![Message Us on WhatsApp about Indiamart Scraper](https://raw.githubusercontent.com/rushikeshcloud/assets/master/images/whatsapp-us.png)](https://www.rushikesh.cloud/l/indiamart-scraper-github-whatsapp)
-
-[![Ask Us by Email about Indiamart Scraper](https://raw.githubusercontent.com/rushikeshcloud/assets/master/images/ask-on-email.png)](mailto:happy.to.help@rushikesh.cloud?subject=Help%20with%20Indiamart%20Scraper%20API&body=I%20need%20help%20using%20the%20Indiamart%20Scraper%20API.)
-
-## ⚡ Popular Scrapers by Rushikesh Cloud
-
-- [**Google Maps Scraper (3,100+ GitHub Stars)**](https://github.com/rushikeshcloud/google-maps-scraper) — type "dentists in New York", get every business as a ready-to-call lead list: phones, emails, websites & reviews. Up to 100K free leads/month.
-- [**Alibaba Scraper**](https://github.com/rushikeshcloud/alibaba-scraper) — Alibaba products, suppliers, price ladders & reviews
-- [**G2 Scraper**](https://www.rushikesh.cloud/tools/g2-scraper) — G2 product details, ratings & AI-found contacts
-- [**Website Email Contact Scraper**](https://www.rushikesh.cloud/tools/website-email-contact-scraper) — emails, phones & socials from any website
-- [**AliExpress Scraper**](https://www.rushikesh.cloud/tools/aliexpress-scraper-api) — live product details, SKU variants, stock & shipping
-- [**Booking Scraper**](https://www.rushikesh.cloud/tools/booking-scraper) — Booking.com hotels: prices, ratings, rooms & amenities
-
-## ⭐ Love It? [Star It ⭐!](https://github.com/RushikeshJadhav2512/indiamartscrapper)
 
 Star the repo ⭐ and become my star hero!
 
